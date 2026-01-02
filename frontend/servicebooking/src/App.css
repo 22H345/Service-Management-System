@@ -1,0 +1,129 @@
+/* ===== Global Styles ===== */
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f6f8;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  background-color: #1e293b;
+  padding: 15px 30px;
+}
+
+.navbar a {
+  color: #fff;
+  margin-right: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Page Title ===== */
+.page-title {
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+/* ===== Card ===== */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* ===== Booking Status ===== */
+.status {
+  padding: 4px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status.Pending {
+  background: #fde68a;
+}
+
+.status.Approved {
+  background: #bbf7d0;
+}
+
+.status.Completed {
+  background: #bfdbfe;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  padding: 7px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+.btn-approve {
+  background-color: #22c55e;
+  color: white;
+}
+
+.btn-complete {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.btn-cancel {
+  background-color: #ef4444;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* ===== Form ===== */
+.form-group {
+  margin-bottom: 15px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.book-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+.book-btn:hover {
+  opacity: 0.9;
+}
+
+/* ===== Home Page ===== */
+.home-card {
+  text-align: center;
+  padding: 40px;
+}
